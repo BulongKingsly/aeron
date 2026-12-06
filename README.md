@@ -78,11 +78,20 @@ php artisan test
 
 ## Screenshots
 
-Save your running screenshots in `docs/screenshots/` and confirm each view before submission:
+### 1. Public Storefront & 3D Pod Showcase (`/`)
+![Aeron Storefront](docs/screenshots/01-storefront.png)
 
-1. **Storefront Landing Page (`/`)** — `docs/screenshots/01-storefront.png`
-2. **Product Catalog & Detail with Stock Adjustment (`/products/{id}`)** — `docs/screenshots/02-product-detail.png`
-3. **Stock Manager Dashboard (`/dashboard`)** — `docs/screenshots/03-dashboard.png`
-4. **Order Detail — Many-to-Many Pivot Management (`/orders/{id}`)** — `docs/screenshots/04-order-pivot.png`
-5. **Supplier Stock Movements — Has-Many-Through (`/suppliers/{id}`)** — `docs/screenshots/05-supplier-through.png`
-6. **Validation Errors on Create/Edit Form (`/products/create`)** — `docs/screenshots/06-validation-errors.png`
+### 2. Product Detail, Stock Adjustment & Movement History (`/products/1`)
+![Product Detail and Stock Adjustment](docs/screenshots/02-product-detail.png)
+
+### 3. Stock Manager Dashboard (`/dashboard`)
+![Stock Manager Dashboard](docs/screenshots/03-dashboard.png)
+
+### 4. Order Detail — Many-to-Many Pivot Management (`/orders/1`)
+![Order Detail Pivot Management](docs/screenshots/04-order-pivot.png)
+
+### 5. Supplier Stock Movements — Has-Many-Through (`/suppliers/1`)
+![Supplier Has-Many-Through Stock Movements](docs/screenshots/05-supplier-through.png)
+
+### 6. Server-Side Validation Errors & Custom SKU Rule (`/products/create`)
+![Validation Errors on Create Product Form](docs/screenshots/06-validation-errors.png)
